@@ -41,6 +41,9 @@ coconut_oil, Carousel Mill, Wind, 3
 refined_flour, Carousel Mill, Wind, 3
 cocoa_powder, Carousel Mill, Wind, 3
 coconut_milk, Carousel Mill, Wind, 3
+sorghum_flour, Carousel Mill, Wind, 3
+silver_dust, Carousel Mill, Wind, 3
+gold_dust, Carousel Mill, Wind, 3
 bread, Claw Game Cooker, Fire, 1
 premium_bread, Claw Game Cooker, Fire, 1
 roasted_soybeans, Claw Game Cooker, Fire, 1
@@ -107,6 +110,7 @@ shell, Mine, Earth, 2
 copper_ore, Mine, Earth, 3
 quartz_ore, Mine, Earth, 3
 gem, Mine, Earth, 3
+silver_ore, Mine, Earth, 3
 wool, Nimbus Bed, Leisure, 2
 quick_wool, Nimbus Bed, Leisure, 3
 petals, Nimbus Bed, Leisure, 3
@@ -147,6 +151,7 @@ cranberry_jam, Simmering Pot, Fire, 3
 cocoa_spread, Simmering Pot, Fire, 3
 agave_syrup, Simmering Pot, Fire, 3
 star, Starfall Hammock, Leisure, 3
+gold_speck_cap, Starfall Hammock, Leisure, 3
 sea_salt, Tidewhisper Sandcastle, Leisure, 1
 quick_sea_salt, Tidewhisper Sandcastle, Leisure, 2
 pearl, Tidewhisper Sandcastle, Leisure, 3

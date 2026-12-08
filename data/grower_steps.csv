@@ -51,6 +51,15 @@ agave, Farmland, Collecting, Grass, 1, 3
 quick_strawberry, Farmland, Reclaiming, Earth, 1, 5
 quick_strawberry, Farmland, Sowing, Grass, 1, 3
 quick_strawberry, Farmland, Collecting, Grass, 1, 3
+sorghum, Farmland, Reclaiming, Earth, 1, 5
+sorghum, Farmland, Sowing, Grass, 1, 3
+sorghum, Farmland, Collecting, Grass, 1, 3
+premium_potato, Farmland, Reclaiming, Earth, 1, 5
+premium_potato, Farmland, Sowing, Grass, 1, 3
+premium_potato, Farmland, Collecting, Grass, 1, 3
+quick_agave, Farmland, Reclaiming, Earth, 1, 5
+quick_agave, Farmland, Sowing, Grass, 1, 3
+quick_agave, Farmland, Collecting, Grass, 1, 3
 willow_wood, Woodland, Reclaiming, Earth, 1, 5
 willow_wood, Woodland, Sowing, Grass, 1, 3
 willow_wood, Woodland, Logging, Dark, 1, 3
