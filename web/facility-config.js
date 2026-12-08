@@ -190,6 +190,7 @@ export const SPECIAL_RECIPES = [
     { name: 'strawberry_candy', facility: 'Blazing Stove' },
     { name: 'flowers_in_a_bottle', facility: 'Crafting Table' },
     { name: 'lotion', facility: 'Phonolfactory Table' },
+    { name: 'orange_flower_rice_drink', facility: 'Blazing Stove' }
 ];
 
 // The limited-time Homeland seasons, newest first; the page runs one at a time, picked in the
