@@ -19,7 +19,6 @@
         </div>
     </header>
     <p class="subtitle">aniimo homeland production optimizer</p>
-    <p class="disclaimer"><span class="disclaimer-icon" aria-hidden="true">⚠</span>A few recipes, facility levels and counts haven't been confirmed in game yet; they're marked where they're used.</p>
 
     <div class="container">
 
@@ -500,21 +499,21 @@
                 button.textContent = 'light';
             }
         }
-        
+
         window.showHelp = function() {
             document.getElementById('helpModal').classList.add('show');
         }
-        
+
         window.closeHelp = function() {
             document.getElementById('helpModal').classList.remove('show');
         }
-        
+
         window.closeHelpOnBackdrop = function(event) {
             if (event.target.id === 'helpModal') {
                 closeHelp();
             }
         }
-        
+
         window.showMath = function() {
             document.getElementById('mathModal').classList.add('show');
             // Trigger MathJax to render
@@ -522,17 +521,17 @@
                 MathJax.typesetPromise();
             }
         }
-        
+
         window.closeMath = function() {
             document.getElementById('mathModal').classList.remove('show');
         }
-        
+
         window.closeMathOnBackdrop = function(event) {
             if (event.target.id === 'mathModal') {
                 closeMath();
             }
         }
-        
+
         // Close modal on Escape key
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
