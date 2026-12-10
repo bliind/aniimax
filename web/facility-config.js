@@ -190,7 +190,8 @@ export const SPECIAL_RECIPES = [
     { name: 'strawberry_candy', facility: 'Blazing Stove' },
     { name: 'flowers_in_a_bottle', facility: 'Crafting Table' },
     { name: 'lotion', facility: 'Phonolfactory Table' },
-    { name: 'orange_flower_rice_drink', facility: 'Blazing Stove' }
+    { name: 'orange_flower_rice_drink', facility: 'Blazing Stove' },
+    { name: 'honey_coffee_bread', facility: 'Claw Game Cooker' }
 ];
 
 // The limited-time Homeland seasons, newest first; the page runs one at a time, picked in the
@@ -201,6 +202,29 @@ export const SPECIAL_RECIPES = [
 // whose CSV holds the recipes and seed costs. `hint` and `budgetLabel` are whole sentences so the
 // locale catalogs can translate them as they are.
 export const SEASONS = [
+    {
+        id: 'starfrost_ode',
+        name: 'Starfrost Ode',
+        currency: 'Frostbell Fruits',
+        points: 'Joy Points',
+        minHomeLevel: 10,
+        hint: "A seasonal event with its own currency, Frostbell Fruits, which buys the season's seeds. Keeping enough beans on hand is up to you; plans show how much their seeds use. Season items also earn Joy Points, which you can rank under Priorities.",
+        budgetLabel: 'Frostbell Fruits you can spend on seeds a day',
+        recipeNotes: [
+            { name: 'gingerbread_base' },
+            { name: 'pine_needle_ginger_candy' },
+            { name: 'gingerbread_man' },
+            { name: 'pine_needle_dye' },
+            { name: 'ginger_dye' },
+            { name: 'pine_needle_wreath' },
+            { name: 'pine_needle_gingerbread_house' },
+            { name: 'cedarwood_incense' },
+            { name: 'pine_needle_ginger_tea' },
+            { name: 'pine_needle_coaster' },
+            { name: 'ginger_yellow_scarf' },
+            { name: 'gingerbread_man_stocking' },
+        ],
+    },
     {
         // 29 Oct to 10 Dec 2026, verified in game. Its crops need a Sunlamp.
         id: 'magical_wonder_night',
@@ -249,7 +273,7 @@ export const SEASONS = [
 ];
 
 // The season the page starts on: the one running now.
-export const DEFAULT_SEASON = 'magical_wonder_night';
+export const DEFAULT_SEASON = 'starfrost_ode';
 
 // The season with `id`, ended or not, or the default one for an unknown id; for naming a season's
 // recipes in the recipe reference.
@@ -293,7 +317,10 @@ export const LEVEL_UP_COSTS = {
     19: { coins: 17100000, items: [['densified_timber_component', 400], ['microcrystalline_ore_plate', 220]] },
     20: { coins: 20800000, items: [['densified_timber_component', 490], ['microcrystalline_ore_plate', 270]] },
     21: { coins: 34300000, items: [['densified_timber_component', 830], ['microcrystalline_ore_plate', 460]] },
-    22: { coins: 52600000, items: [['densified_timber_component', 1190], ['microcrystalline_ore_plate', 1320]] }
+    22: { coins: 52600000, items: [['densified_timber_component', 1190], ['microcrystalline_ore_plate', 1320]] },
+    23: { coins: 98830000, items: [['faux_wood_frame', 370], ['ceramoclast_component', 390]] },
+    24: { coins: 125750000, items: [['faux_wood_frame', 690], ['ceramoclast_component', 460]] },
+    25: { coins: 152970000, items: [['faux_wood_frame', 830], ['ceramoclast_component', 520]] },
 };
 
 // The Woodworking Bench and Chimney Kiln chains, lowest tier first: what a player might have in
@@ -378,14 +405,14 @@ export const FACILITY_CATEGORIES = ['Materials', 'Environment', 'Aniimo Material
 export const FACILITY_CATEGORY_BY_NAME = new Map(FACILITIES.map(f => [f.name, f.category]));
 
 // Highest RV (Homeland) level in the game.
-export const MAX_HOME_LEVEL = 22;
+export const MAX_HOME_LEVEL = 25;
 
 // Highest level of each upgrade module at each RV level (index = RV level - 1).
 export const MODULE_MAX_LEVELS = {
-    ecological_module: [0, 0, 1, 1, 1, 1, 2, 3, 3, 3, 4, 5, 5, 6, 6, 6, 7, 8, 8, 8, 9, 9],
+    ecological_module: [0, 0, 1, 1, 1, 1, 2, 3, 3, 3, 4, 5, 5, 6, 6, 6, 7, 8, 8, 8, 9, 9, 10],
     kitchen_module: [0, 1, 1, 2, 2, 2, 2, 3, 3, 4, 4, 4, 5, 5, 5, 6, 6, 6, 7, 7, 7, 7],
-    resource_detector: [0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 4, 5, 5, 6, 6, 7, 7, 8, 9, 9, 10],
-    crafting_module: [0, 0, 0, 0, 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 4, 4, 5, 6, 7, 7, 7, 8],
+    resource_detector: [0, 0, 0, 0, 1, 1, 1, 2, 2, 2, 3, 4, 5, 5, 6, 6, 7, 7, 8, 9, 9, 10, 11, 12, 13],
+    crafting_module: [0, 0, 0, 0, 1, 1, 2, 2, 2, 3, 3, 4, 4, 4, 4, 4, 5, 6, 7, 7, 7, 8, 8, 8, 9],
 };
 
 // The value for RV level `homeLevel` in a per-RV list, keeping the last value past its end.
@@ -395,7 +422,7 @@ function atHomeLevel(list, homeLevel) {
 
 // How many Aniimo can live on the homeland at each RV level (index = RV level - 1; `null` where
 // unknown).
-export const ANIIMO_MAX = [null, 8, 11, 14, 17, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 43, 44, 45, 46, 47];
+export const ANIIMO_MAX = [null, 8, 11, 14, 17, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 43, 44, 45, 46, 47, 48, 49, 50];
 
 // Everything a player at `homeLevel` could have: each facility at its highest unlocked level, as
 // many as that RV level allows (see `counts`), and every module at its cap for that RV level. Returns the same shapes simple
