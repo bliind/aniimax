@@ -177,6 +177,7 @@ fn embedded_season_csv(id: &str) -> Option<&'static str> {
     match id {
         "magical_wonder_night" => Some(include_str!("../data/magical_wonder_night.csv")),
         "harvest_moon_festival" => Some(include_str!("../data/harvest_moon_festival.csv")),
+        "starfrost_ode" => Some(include_str!("../data/starfrost_ode.csv")),
         _ => None,
     }
 }
@@ -610,7 +611,7 @@ pub fn optimize(input_json: &str) -> String {
             0.0,
             &facility_counts,
         );
-        
+
         match (parallel_path, single_path) {
             (Some(p), Some(s)) => {
                 // Use the faster approach
