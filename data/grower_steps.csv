@@ -123,3 +123,9 @@ magic_pumpkin, Farmland, Reaping, Dark, 1, 3
 memory_lanternfruit, Farmland, Reclaiming, Earth, 1, 5
 memory_lanternfruit, Farmland, Sowing, Grass, 1, 3
 memory_lanternfruit, Farmland, Reaping, Dark, 1, 3
+baby_ginger, Farmland, Reclaiming, Earth, 1, 5
+baby_ginger, Farmland, Sowing, Grass, 1, 3
+baby_ginger, Farmland, Reaping, Dark, 1, 3
+frostpine_needles, Woodland, Reclaiming, Earth, 1, 5
+frostpine_needles, Woodland, Sowing, Grass, 1, 3
+frostpine_needles, Woodland, Collecting, Grass, 1, 3
